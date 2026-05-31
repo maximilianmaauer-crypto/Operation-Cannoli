@@ -1,7 +1,86 @@
-<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Startseite · Operation Cannoli</title><meta name="description" content="Operation Cannoli: Geburtstagstrip nach Poli bei Rom."><link rel="preconnect" href="https://images.unsplash.com"><link rel="stylesheet" href="css/style.css"></head><body class=""><nav class="site-nav">
-  <a class="brand" href="index.html"><span>OC</span><b>Operation Cannoli</b></a>
-  <button class="menu-toggle" aria-label="Menü öffnen">☰</button>
-  <div class="nav-links">
-    <a href="index.html">Home</a><a href="unterkunft.html">Unterkunft</a><a href="anreise.html">Anreise</a><a href="aufgaben.html">Aufgaben</a><a href="essen.html">Essensplan</a><a href="restaurants.html">Restaurants</a><a href="karte.html">Karte</a><a href="timetable.html">Timetable</a>
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Operation Cannoli</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <div class="modal" id="insuranceModal" aria-hidden="false">
+    <div class="modal-card">
+      <button class="modal-x" id="closeModal" aria-label="Banner schließen">×</button>
+      <p class="overline">Heute schon an morgen gedacht?</p>
+      <img src="images/ah-versicherung.jpg" alt="A&H Versicherung" class="modal-img" />
+      <div class="insurance-logo">A&amp;H</div>
+      <div class="insurance-sub">Versicherung</div>
+      <button class="gold-btn" id="lifeInsuranceBtn">Ja ich will eine Lebensversicherung</button>
+    </div>
   </div>
-</nav><header class="hero"><div class="hero-content reveal"><p class="kicker">11.–14. Juni 2025 · Villa Sant’Angelo · Poli</p><h1>Operation<br>Cannoli</h1><p class="lead">Ein 30. Geburtstagstrip bei Rom: Villa, Pool, Pasta, Restaurants, Aufgabenliste und Timetable in einer kleinen Reise-App.</p><div class="countdown" data-countdown="2025-06-11T15:00:00+02:00"><div><strong data-days>00</strong><span>Tage</span></div><div><strong data-hours>00</strong><span>Stunden</span></div><div><strong data-minutes>00</strong><span>Minuten</span></div><div><strong data-seconds>00</strong><span>Sekunden</span></div></div><div class="actions"><a class="btn primary" href="timetable.html">Timetable öffnen</a><a class="btn ghost" href="karte.html">Karte ansehen</a></div></div></header><main><section class="intro-grid section"><article class="glass-card"><p class="kicker dark">Mission Briefing</p><h2>Poli, Pasta, Pool.</h2><p>Die Villa Sant’Angelo liegt in Poli in der Provinz Rom. Der Trip läuft vom 11. bis 14. Juni 2025. Check-in ist ab 15:00 Uhr, Check-out bis 11:00 Uhr.</p></article><article class="stat-card"><span>Distanz</span><strong>40</strong><p>km östlich von Rom</p></article><article class="stat-card"><span>Dorf</span><strong>900</strong><p>m bis Poli</p></article><article class="stat-card"><span>Modus</span><strong>30</strong><p>Geburtstag</p></article></section><section class="section"><div class="weather-grid"><div><p class="kicker dark">Live-Bereich</p><h2>Wetter in Poli</h2><p>Die Wetterdaten werden clientseitig über Open-Meteo geladen. Bei GitHub Pages oder Netlify ist kein API-Key erforderlich.</p></div><div class="weather-card" data-weather><span class="label">Aktuell</span><div class="weather-main" data-temp>--°C</div><h3 data-desc>Wetter wird geladen …</h3><div class="weather-meta"><span class="pill" data-feels>--</span><span class="pill" data-range>--</span><span class="pill" data-humidity>--</span><span class="pill" data-wind>--</span></div></div></div></section><section class="section"><div class="section-head"><p class="kicker dark">Schnellzugriff</p><h2>Alles Wichtige ohne Sucherei.</h2></div><div class="cards four"><a class="tile" href="anreise.html"><b>Anreise</b><span>Zug, Shuttle, Taxi, Check-in und Check-out.</span></a><a class="tile" href="essen.html"><b>Essensplan</b><span>Vegetarische Gerichte und Rezepte aus dem Dokument.</span></a><a class="tile" href="restaurants.html"><b>Restaurants</b><span>Trattorien, Pizza, Routenbuttons und Karten.</span></a><a class="tile" href="aufgaben.html"><b>Aufgaben</b><span>Direkter Link zur externen Aufgaben-App.</span></a></div></section><section class="section map-grid"><div><p class="kicker dark">Villa-Standort</p><h2>Interaktive Karte</h2><p>Die Karte ist als Google-Maps-Embed eingebunden und zeigt den Standort der Villa Sant’Angelo in Poli.</p><a class="btn dark" href="https://www.google.com/maps/dir/?api=1&destination=Villa%20Sant%20Angelo%20Poli%20Roma" target="_blank">Route öffnen</a></div><iframe class="map-embed" loading="lazy" allowfullscreen src="https://www.google.com/maps?q=Villa%20Sant%20Angelo%20Poli%20Roma&output=embed"></iframe></section></main><footer class="footer"><div><strong>Operation Cannoli</strong><p>Villa Sant’Angelo · Poli bei Rom · 11.–14. Juni 2025</p></div><div class="footer-actions"><a href="https://operation-cannoli.netlify.app/" target="_blank">Aufgaben</a><a href="https://docs.google.com/document/d/1y9hqBdNtEHXS3f8JfHGwzeiJNEHXRcshb-1_pFs_oBo/edit?tab=t.0" target="_blank">Google Doc</a></div></footer><script src="js/main.js"></script></body></html>
+
+  <header class="site-header">
+    <a class="brand" href="index.html"><span>Operation</span><span>Cannoli</span><i></i></a>
+    <nav>
+      <a href="unterkunft.html">Unterkunft</a>
+      <a href="anreise.html">Anreise</a>
+      <a href="essen.html">Essen</a>
+      <a href="restaurants.html">Restaurants</a>
+      <a href="timetable.html">Timetable</a>
+      <a href="aufgaben.html">Aufgaben</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <p class="kicker">La famiglia, un obiettivo</p>
+        <h1>Operation<br>Cannoli</h1>
+        <p class="trip-meta">11. – 14. Juni 2026<br>Villa Sant’Angelo, Poli</p>
+        <div class="countdown" data-countdown="2026-06-11T15:00:00">
+          <div><strong id="days">000</strong><span>Tage</span></div>
+          <div><strong id="hours">00</strong><span>Std</span></div>
+          <div><strong id="minutes">00</strong><span>Min</span></div>
+          <div><strong id="seconds">00</strong><span>Sek</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="weather-section section-narrow">
+      <div class="section-head inline">
+        <h2>Wetter in Poli</h2>
+        <span id="weatherStatus">Live-Vorschau lädt …</span>
+      </div>
+      <div class="weather-grid" id="weatherGrid">
+        <div class="weather-card skeleton"></div><div class="weather-card skeleton"></div><div class="weather-card skeleton"></div><div class="weather-card skeleton"></div>
+      </div>
+    </section>
+
+    <section class="section-narrow">
+      <div class="section-head"><h2>Schnellzugriffe</h2></div>
+      <div class="quick-grid">
+        <a class="quick-card" href="unterkunft.html"><img src="https://static.wixstatic.com/media/nsplsh_f644b0aa46d24994a58aa55f6b44cbf8~mv2.jpg/v1/fill/w_900,h_580,al_c,q_85,usm_0.66_1.00_0.01/nsplsh_f644b0aa46d24994a58aa55f6b44cbf8~mv2.jpg" alt="Villa Sant’Angelo"><span>Unterkunft</span></a>
+        <a class="quick-card" href="anreise.html"><img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=900&q=80" alt="Zug"><span>Anreise</span></a>
+        <a class="quick-card" href="essen.html"><img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80" alt="Italienisches Essen"><span>Essen</span></a>
+        <a class="quick-card" href="restaurants.html"><img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=900&q=80" alt="Restaurant"><span>Restaurants</span></a>
+        <a class="quick-card" href="timetable.html"><img src="https://images.unsplash.com/photo-1506784365847-bbad939e9335?auto=format&fit=crop&w=900&q=80" alt="Kalender"><span>Timetable</span></a>
+        <a class="quick-card" href="aufgaben.html"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=80" alt="Aufgabenliste"><span>Aufgaben</span></a>
+      </div>
+    </section>
+
+    <section class="section-narrow">
+      <div class="section-head"><h2>Villa Sant’Angelo</h2></div>
+      <div class="villa-gallery">
+        <img src="https://static.wixstatic.com/media/nsplsh_f644b0aa46d24994a58aa55f6b44cbf8~mv2.jpg/v1/fill/w_900,h_580,al_c,q_85,usm_0.66_1.00_0.01/nsplsh_f644b0aa46d24994a58aa55f6b44cbf8~mv2.jpg" alt="Villa Sant’Angelo außen">
+        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=900&q=80" alt="Villa Pool">
+        <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=900&q=80" alt="Villa Innenbereich">
+        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80" alt="Villa Terrasse">
+      </div>
+      <div class="center"><a class="outline-btn" href="unterkunft.html">Mehr zur Unterkunft</a></div>
+    </section>
+  </main>
+
+  <footer>“La famiglia è tutto.”</footer>
+</body>
+</html>
